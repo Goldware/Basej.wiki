@@ -14,7 +14,7 @@ Now, you will be able to setup your client with your server, and you will put da
 
 ## Client
 Who said server, said client. For the time being, PHP is the only language who has a connector with Basej. This connector or client, is located in the source rootpath _Client/php_.
-In this folder, there is _index.php_ and _basej.php_ (the connector). To learn how to use it, visit this link.
+In this folder, there is _index.php_ and _basej.php_ (the connector). To learn how to use it, visit this [link](https://github.com/Goldware/Basej/wiki/PHP-Client).
 
 ## Launch server
 To launch your Basej server, it's so easy. If you're on Linux, execute the script _launch-linux.sh_, and on Windows, execute _launch-windows.bat_. Now you're ready to publish your applications !

@@ -6,7 +6,7 @@ Download the [source](https://github.com/Goldware/Basej.git) of Basej, decompres
 
 Next, you must create a base and a cluster. First, go to _/base_. There's already a base called "test". If you would create another base, create a folder and named it with the name of your base. Then, open _/base/list.json_ and in the array, put the name of your base.
 
-To finish, you will create a cluster to put your data. First, go to the path of your base and create a folder named with the name of your cluster. In this folder, create two files _values.json_ and _pattern.json_. In _pattern.json_ writes an array likes this : 
+To finish, you will create a cluster to put your data. First, go to the path of your base and create a folder named with the name of your cluster. In this folder, create two files _values.json_ and _pattern.json_. In _pattern.json_ writes an array like this : 
 `['', '', 0]`
 The file _pattern.json_ will set the rules of your cluster. Here, we decided this cluster accept 3 values, whose 2 _string_ and one _integer_.
 
